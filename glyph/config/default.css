@@ -1,0 +1,32 @@
+.center{
+    text-align: center;
+}
+
+.right{
+    text-align: right;
+}
+
+.left{
+    text-align: left;
+}
+
+body {
+  counter-reset: h2counter; 
+}
+
+h2.n {
+  counter-increment: h2counter;
+  counter-reset: h3counter;
+}
+
+h3.n {
+  counter-increment: h3counter;
+}
+
+h2.n::before {
+  content: counter(h2counter) ". ";
+}
+
+h3.n::before {
+  content: counter(h2counter) "." counter(h3counter) " ";
+}

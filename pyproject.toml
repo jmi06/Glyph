@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glyph"
+version = "0.1.0"
+description = "A simple, fast, TeX inspired markup language"
+authors = [{name = "Jack Ibsen", email = "you@example.com"}]
+requires-python = ">=3.7"
+
+[project.scripts]
+glyph = "glyph.main:main" 
+
+[tool.setuptools.package-data]
+glyph = ["glyph/config/*"]
